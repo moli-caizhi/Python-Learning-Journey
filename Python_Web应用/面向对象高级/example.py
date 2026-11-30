@@ -109,7 +109,7 @@ class LibrarySystem:
         self.load_members_data()
 
     def load_books_data(self):
-        # 加载书籍数据 --> ../ 向上跳一层，去到 Python Web应用, 再进入同级的 data 目录
+        # 加载书籍数据 --> ../ 向上跳一层，去到 Python_Web应用, 再进入同级的 data 目录
         with open("../data/books.json", "r", encoding="utf-8") as f:
             books_data = json.load(f)
             for book in books_data:

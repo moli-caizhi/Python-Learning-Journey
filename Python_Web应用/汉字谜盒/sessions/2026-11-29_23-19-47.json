@@ -1,0 +1,29 @@
+{
+  "current_session": "2026-11-29_23-19-47",
+  "messages": [
+    {
+      "role": "user",
+      "content": "你好"
+    },
+    {
+      "role": "assistant",
+      "content": "你好！来玩字谜吧。  \n“田里长草”（打一字）。"
+    },
+    {
+      "role": "user",
+      "content": "苗"
+    },
+    {
+      "role": "assistant",
+      "content": "太棒了！答对了！就是‘苗’字！要不要再来一题？"
+    },
+    {
+      "role": "user",
+      "content": "来"
+    },
+    {
+      "role": "assistant",
+      "content": "“十个哥哥”（打一字）。"
+    }
+  ]
+}
