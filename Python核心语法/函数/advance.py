@@ -214,24 +214,24 @@ print(data_list)
 #-----------------------------------------案例------------------------------------------
 # n的阶乘
 # 定义一个函数,根据传入的数据, 计算该数据的阶乘
-# def factorial (n):
-#     # # 我写的, 繁琐了 TvT
-#     # fa = 1
-#     # while True:
-#     #     if num > 0:
-#     #         fa *= n
-#     #         n -= 1
-#     #     else:
-#     #         break
-#     # return fa
-#
-#     fa = 1
-#     while n > 0:
-#
-#         fa *= n
-#         n -= 1
-#     return fa
-# print(factorial(4))
+def factorial (n):
+    # # 我写的, 繁琐了 TvT
+    # fa = 1
+    # while True:
+    #     if num > 0:
+    #         fa *= n
+    #         n -= 1
+    #     else:
+    #         break
+    # return fa
+
+    fa = 1
+    while n > 0:
+
+        fa *= n
+        n -= 1
+    return fa
+print(factorial(4))
 
 
 # 案例1: n的阶乘定义一个函数,根据传入的数据, 计算该数据的阶乘

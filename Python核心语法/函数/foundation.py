@@ -43,115 +43,115 @@ print(circle_area(10)) # 可以不用重新定义变量接收, 直接调用输�
 
 #------------------------------函数说明文档-----------------------------------
 # 函数1: 计算圆的面积
-# def circle_area(r):
-#     """
-#     根据圆的半径, 计算圆的面积
-#     :param r: 半径
-#     :return: 圆的面积
-#     """
-#     area = 3.14 * r ** 2
-#     return area
-#
-# c_area = circle_area(10.)
-# print(c_area)
-#
-# # 函数2: 计算长方形的面积
-# def rectangle_area(l,w): # 函数定义时如果有多个参数,多个参数之间用 , 分格
-#     """
-#     根据长方形的长度和宽度, 计算长方形的面积
-#     :param l: 长度
-#     :param w: 宽度
-#     :return: 长方形的面积
-#     """
-#     area = l * w
-#     return area
-#
-# help(rectangle_area) # 调用 help() 内置函数来查看说明文档
-#
-# print(rectangle_area(20,10))
-#
-#
-# # 函数3: 计算圆的面积和周长 -->如果返回值有多个, 多个返回值之间用逗号分隔 --> 多个返回值会封装到元组之中
-# # round(number, ndigits) 内置函数, number: 为表达式, ndigits: 你要保留的小数位数(1为保留一位, 2为两位...)
-# def circle_area_len(r):
-#     """
-#     根据圆的半径, 计算圆的面积和周长
-#     :param r: 半径
-#     :return: 圆的面积, 圆的周长
-#     """
-#     return round(3.14 * r * r, 1), round(2 * 3.14 * r, 1)
-# al = circle_area_len(10)
-# print(al)
-# print(type(al))
-#
-# area, len = circle_area_len(10) # 解包
-# print(area)
-# print(len)
+def circle_area(r):
+    """
+    根据圆的半径, 计算圆的面积
+    :param r: 半径
+    :return: 圆的面积
+    """
+    area = 3.14 * r ** 2
+    return area
+
+c_area = circle_area(10.)
+print(c_area)
+
+# 函数2: 计算长方形的面积
+def rectangle_area(l,w): # 函数定义时如果有多个参数,多个参数之间用 , 分格
+    """
+    根据长方形的长度和宽度, 计算长方形的面积
+    :param l: 长度
+    :param w: 宽度
+    :return: 长方形的面积
+    """
+    area = l * w
+    return area
+
+help(rectangle_area) # 调用 help() 内置函数来查看说明文档
+
+print(rectangle_area(20,10))
+
+
+# 函数3: 计算圆的面积和周长 -->如果返回值有多个, 多个返回值之间用逗号分隔 --> 多个返回值会封装到元组之中
+# round(number, ndigits) 内置函数, number: 为表达式, ndigits: 你要保留的小数位数(1为保留一位, 2为两位...)
+def circle_area_len(r):
+    """
+    根据圆的半径, 计算圆的面积和周长
+    :param r: 半径
+    :return: 圆的面积, 圆的周长
+    """
+    return round(3.14 * r * r, 1), round(2 * 3.14 * r, 1)
+al = circle_area_len(10)
+print(al)
+print(type(al))
+
+area, len = circle_area_len(10) # 解包
+print(area)
+print(len)
 
 
 #------------------------------------函数的嵌套调用---------------------------------------
-# # 函数的调用遵循栈的结构, 最后被调用的函数最先返回(后进先出)
-# def function_a():
-#     print("a ... before")
-#     function_b()
-#     print("a ... after")
-#
-# def function_b():
-#     print("b ... before")
-#     function_c()
-#     print("b ... after")
-#
-# def function_c():
-#     print("c ... ")
-#
-# function_a()
-#
-# print("函数调用完毕~")
+# 函数的调用遵循栈的结构, 最后被调用的函数最先返回(后进先出)
+def function_a():
+    print("a ... before")
+    function_b()
+    print("a ... after")
+
+def function_b():
+    print("b ... before")
+    function_c()
+    print("b ... after")
+
+def function_c():
+    print("c ... ")
+
+function_a()
+
+print("函数调用完毕~")
 
 
 #-------------------------------------案例--------------------------------------
-# # 1. 定义一个函数：根据传入的底和高计算三角形面积的函数（三角形面积 = 底 × 高 / 2）。
-# def triangle_area(b, h):
-#     """
-#     根据三角形的底和高, 计算三角形的面积
-#     :param b: 底
-#     :param h: 高
-#     :return: 三角形的面积
-#     """
-#     area = b * h / 2
-#     return area
-# print("底为4, 高为2的三角形的面积为: ", triangle_area(4, 2))
-#
-# # 2. 定义一个函数：计算传入的字符串中元音字母的个数（元音字母为 aeiouAEIOU）。
-# def count_aeiou(s):
-#     """
-#     统计字符串中元音字母的个数
-#     :param s: 字符串
-#     :return: 元音字母的个数
-#     """
-#
-#     num = 0
-#     for w in s:
-#         if w in 'aeiouAEIOU':
-#             num += 1
-#     return num
-# print(count_aeiou("Hello World Hello Python OK"))
-#
-# # 3. 定义一个函数：计算传入的班级学员高考成绩列表中成绩的最高分、最低分、平均分 (保留 1 位小数)，并返回。
-# def calc_score(score_list):
-#     """
-#     计算传入的班级学员高考成绩列表中成绩的最高分、最低分、平均分 (保留 1 位小数)
-#     :param score_list: 传入的班级学员高考成绩列表
-#     :return: 最高分、最低分、平均分
-#     """
-#     max_s = max(score_list)
-#     min_s = min(score_list)
-#     avg_s = round(sum(score_list) / len(score_list), 1)
-#     return max_s, min_s, avg_s
-#
-# s_list= [690, 609, 407, 509, 700, 409, 300, 500]
-# max_score, min_score, avg_score = calc_score(s_list) # 解包
-# print(f"最高分: {max_score}, 最低分{min_score}, 平均分{avg_score}")
+# 1. 定义一个函数：根据传入的底和高计算三角形面积的函数（三角形面积 = 底 × 高 / 2）。
+def triangle_area(b, h):
+    """
+    根据三角形的底和高, 计算三角形的面积
+    :param b: 底
+    :param h: 高
+    :return: 三角形的面积
+    """
+    area = b * h / 2
+    return area
+print("底为4, 高为2的三角形的面积为: ", triangle_area(4, 2))
+
+# 2. 定义一个函数：计算传入的字符串中元音字母的个数（元音字母为 aeiouAEIOU）。
+def count_aeiou(s):
+    """
+    统计字符串中元音字母的个数
+    :param s: 字符串
+    :return: 元音字母的个数
+    """
+
+    num = 0
+    for w in s:
+        if w in 'aeiouAEIOU':
+            num += 1
+    return num
+print(count_aeiou("Hello World Hello Python OK"))
+
+# 3. 定义一个函数：计算传入的班级学员高考成绩列表中成绩的最高分、最低分、平均分 (保留 1 位小数)，并返回。
+def calc_score(score_list):
+    """
+    计算传入的班级学员高考成绩列表中成绩的最高分、最低分、平均分 (保留 1 位小数)
+    :param score_list: 传入的班级学员高考成绩列表
+    :return: 最高分、最低分、平均分
+    """
+    max_s = max(score_list)
+    min_s = min(score_list)
+    avg_s = round(sum(score_list) / len(score_list), 1)
+    return max_s, min_s, avg_s
+
+s_list= [690, 609, 407, 509, 700, 409, 300, 500]
+max_score, min_score, avg_score = calc_score(s_list) # 解包
+print(f"最高分: {max_score}, 最低分{min_score}, 平均分{avg_score}")
 
 
 #----------------------------------------练习-----------------------------------------
